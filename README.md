@@ -99,7 +99,7 @@ Recommended cleanup steps:
 
 Always verify that resources have been successfully removed.
 
-[Building Your First Cloud Contact Center with Amazon Connect – Hashnode]([PASTE_YOUR_HASHNODE_LINK_HERE](https://arwa-abosada.hashnode.dev/building-your-first-cloud-contact-center-with-amazon-connect-a-step-by-step-guide))
+[Building Your First Cloud Contact Center with Amazon Connect – Hashnode](https://arwa-abosada.hashnode.dev/building-your-first-cloud-contact-center-with-amazon-connect-a-step-by-step-guide)
 
 ## Learning Resources
 
